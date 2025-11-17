@@ -78,7 +78,7 @@ export class UsersService {
         hasPrevPage: page > 1,
       },
       links: {
-        next: page < 1 ? `/users/page=${page + 1}&limit=${limit}` + (search ? `&search=${search}`: '') : null,
+        next: page < lastPage ? `/users/page=${page + 1}&limit=${limit}` + (search ? `&search=${search}`: '') : null,
         prev: page > 1 ? `/users?page=${page - 1}&limit=${limit}` + (search ? `&search=${search}` : '') : null,
       }
     }
