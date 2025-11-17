@@ -10,6 +10,7 @@ import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
 import { MailService } from './modules/mail/mail.service';
 import { MailModule } from './modules/mail/mail.module';
+import { HouseholdModule } from './modules/household/household.module';
 
 @Module({
   imports: [
@@ -21,7 +22,8 @@ import { MailModule } from './modules/mail/mail.module';
     }),
     AuthModule,
     UsersModule,
-    MailModule
+    MailModule,
+    HouseholdModule
   ],
   providers: [
     {
